@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T16:30:01Z",
+ "generated_at": "2026-11-30T17:00:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -22,8 +22,16 @@
  "poller_events_26h": [],
  "news_headlines": [
   {
-   "title": "Magic: The Gathering\u00ae | Star Trek\u2122 Commander Decklists",
-   "url": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists"
+   "title": "Secret Lair: My Arrakis, My Superdrop",
+   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
+  },
+  {
+   "title": "Banned and Restricted Announcement \u2013 November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026"
+  },
+  {
+   "title": "The Joy of Others",
+   "url": "https://magic.wizards.com/en/news/making-magic/the-joy-of-others"
   },
   {
    "title": "Where to Play Magic: The Gathering\u00ae | Star Trek\u2122",
@@ -32,10 +40,6 @@
   {
    "title": "Collecting Magic: The Gathering\u00ae | Star Trek\u2122",
    "url": "https://magic.wizards.com/en/news/feature/collecting-star-trek"
-  },
-  {
-   "title": "Magic Levels Up with Extra Life for 2026",
-   "url": "https://magic.wizards.com/en/news/announcements/magic-levels-up-with-extra-life-for-2026"
   },
   {
    "title": "Collecting Nauctis: The Sunken Realm | A First Look",
@@ -58,18 +62,6 @@
    "url": "https://magic.wizards.com/en/news/feature/star-trek-release-notes"
   },
   {
-   "title": "MTG Arena",
-   "url": "https://magic.wizards.com/en/news/mtg-arena"
-  },
-  {
-   "title": "John Schork",
-   "url": "https://magic.wizards.com/en/news/archive?author=5eYpIkMkCLHOSsEVcqReDs"
-  },
-  {
-   "title": "Wizards of the Coast",
-   "url": "https://magic.wizards.com/en/news/archive?author=16KYD58d7OtFD4QhXVB23e"
-  },
-  {
    "title": "Making Magic",
    "url": "https://magic.wizards.com/en/news/making-magic"
   },
@@ -78,8 +70,16 @@
    "url": "https://magic.wizards.com/en/news/archive?author=408M0U2kfLQxXWQBue2Gjb"
   },
   {
-   "title": "Feature",
-   "url": "https://magic.wizards.com/en/news/feature"
+   "title": "Announcements",
+   "url": "https://magic.wizards.com/en/news/announcements"
+  },
+  {
+   "title": "Carmen Klomparens",
+   "url": "https://magic.wizards.com/en/news/archive?author=1M1YMw3sfInI8hxMtrmb2S"
+  },
+  {
+   "title": "Jadine Klomparens",
+   "url": "https://magic.wizards.com/en/news/archive?author=7I6mT6EEM0s2v48BZvisQF"
   }
  ],
  "news_fetch_ok": true
