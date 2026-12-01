@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T18:00:01Z",
+ "generated_at": "2026-12-01T18:30:02Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -22,16 +22,16 @@
  "poller_events_26h": [],
  "news_headlines": [
   {
-   "title": "Secret Lair: My Arrakis, My Superdrop",
-   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
-  },
-  {
    "title": "Banned and Restricted Announcement \u2013 November 30, 2026",
    "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026"
   },
   {
    "title": "The Joy of Others",
    "url": "https://magic.wizards.com/en/news/making-magic/the-joy-of-others"
+  },
+  {
+   "title": "Secret Lair: My Arrakis, My Superdrop",
+   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
   },
   {
    "title": "Where to Play Magic: The Gathering\u00ae | Star Trek\u2122",
