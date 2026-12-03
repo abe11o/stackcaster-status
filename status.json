@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:30:02Z",
+ "generated_at": "2026-12-03T18:00:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -21,10 +21,6 @@
  },
  "poller_events_26h": [],
  "news_headlines": [
-  {
-   "title": "The Joy of Others",
-   "url": "https://magic.wizards.com/en/news/making-magic/the-joy-of-others"
-  },
   {
    "title": "Secret Lair: My Arrakis, My Superdrop",
    "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
@@ -80,6 +76,10 @@
   {
    "title": "Announcements",
    "url": "https://magic.wizards.com/en/news/announcements"
+  },
+  {
+   "title": "Carmen Klomparens",
+   "url": "https://magic.wizards.com/en/news/archive?author=1M1YMw3sfInI8hxMtrmb2S"
   }
  ],
  "news_fetch_ok": true
