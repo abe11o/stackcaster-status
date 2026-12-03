@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T18:00:01Z",
+ "generated_at": "2026-12-03T18:30:02Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -58,6 +58,10 @@
    "url": "https://magic.wizards.com/en/news/mtg-arena"
   },
   {
+   "title": "Grant Reid",
+   "url": "https://magic.wizards.com/en/news/archive?author=1r4zPnZXBHnx2aqJCIVNCw"
+  },
+  {
    "title": "John Schork",
    "url": "https://magic.wizards.com/en/news/archive?author=5eYpIkMkCLHOSsEVcqReDs"
   },
@@ -76,10 +80,6 @@
   {
    "title": "Announcements",
    "url": "https://magic.wizards.com/en/news/announcements"
-  },
-  {
-   "title": "Carmen Klomparens",
-   "url": "https://magic.wizards.com/en/news/archive?author=1M1YMw3sfInI8hxMtrmb2S"
   }
  ],
  "news_fetch_ok": true
