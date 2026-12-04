@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T00:00:01Z",
+ "generated_at": "2026-12-04T00:30:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -28,10 +28,6 @@
   {
    "title": "Secret Lair: My Arrakis, My Superdrop",
    "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
-  },
-  {
-   "title": "Where to Play Magic: The Gathering\u00ae | Star Trek\u2122",
-   "url": "https://magic.wizards.com/en/news/feature/where-to-play-star-trek"
   },
   {
    "title": "Collecting Magic: The Gathering\u00ae | Star Trek\u2122",
@@ -80,6 +76,10 @@
   {
    "title": "Making Magic",
    "url": "https://magic.wizards.com/en/news/making-magic"
+  },
+  {
+   "title": "Mark Rosewater",
+   "url": "https://magic.wizards.com/en/news/archive?author=408M0U2kfLQxXWQBue2Gjb"
   }
  ],
  "news_fetch_ok": true
