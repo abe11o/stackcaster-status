@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:00:02Z",
+ "generated_at": "2026-12-04T22:30:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -22,16 +22,16 @@
  "poller_events_26h": [],
  "news_headlines": [
   {
+   "title": "Banned and Restricted Announcement \u2013 November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026"
+  },
+  {
    "title": "Love Your Local Game Store Returns with a New Sol Ring Promo",
    "url": "https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo"
   },
   {
    "title": "MagicCon: Tokyo \u2013 Where Titans Gather",
    "url": "https://magic.wizards.com/en/news/announcements/magiccon-tokyo-where-titans-gather"
-  },
-  {
-   "title": "Secret Lair: My Arrakis, My Superdrop",
-   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-my-arrakis-my-superdrop"
   },
   {
    "title": "Collecting Magic: The Gathering\u00ae | Star Trek\u2122",
