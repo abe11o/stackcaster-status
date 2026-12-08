@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:00:01Z",
+ "generated_at": "2026-12-08T18:30:02Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -66,6 +66,10 @@
    "url": "https://magic.wizards.com/en/news/mtg-arena"
   },
   {
+   "title": "Zach Barash",
+   "url": "https://magic.wizards.com/en/news/archive?author=4GMiCaA57KCSiyf41o2KOJ"
+  },
+  {
    "title": "John Schork",
    "url": "https://magic.wizards.com/en/news/archive?author=5eYpIkMkCLHOSsEVcqReDs"
   },
@@ -76,10 +80,6 @@
   {
    "title": "Mark Rosewater",
    "url": "https://magic.wizards.com/en/news/archive?author=408M0U2kfLQxXWQBue2Gjb"
-  },
-  {
-   "title": "Announcements",
-   "url": "https://magic.wizards.com/en/news/announcements"
   }
  ],
  "news_fetch_ok": true
