@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:30:01Z",
+ "generated_at": "2026-12-08T23:00:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -50,6 +50,10 @@
    "url": "https://magic.wizards.com/en/news/feature/collecting-nauctis-the-sunken-realm"
   },
   {
+   "title": "Banned and Restricted Announcement \u2013 November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026"
+  },
+  {
    "title": "Magic: The Gathering\u00ae | Star Trek\u2122 Update Bulletin",
    "url": "https://magic.wizards.com/en/news/announcements/star-trek-update-bulletin"
   },
@@ -76,10 +80,6 @@
   {
    "title": "John Schork",
    "url": "https://magic.wizards.com/en/news/archive?author=5eYpIkMkCLHOSsEVcqReDs"
-  },
-  {
-   "title": "Making Magic",
-   "url": "https://magic.wizards.com/en/news/making-magic"
   }
  ],
  "news_fetch_ok": true
