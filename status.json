@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T21:00:01Z",
+ "generated_at": "2026-12-09T21:30:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -78,8 +78,8 @@
    "url": "https://magic.wizards.com/en/news/archive?author=4GMiCaA57KCSiyf41o2KOJ"
   },
   {
-   "title": "John Schork",
-   "url": "https://magic.wizards.com/en/news/archive?author=5eYpIkMkCLHOSsEVcqReDs"
+   "title": "Announcements",
+   "url": "https://magic.wizards.com/en/news/announcements"
   }
  ],
  "news_fetch_ok": true
