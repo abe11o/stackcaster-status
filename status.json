@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:30:02Z",
+ "generated_at": "2026-12-11T19:00:02Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -74,12 +74,12 @@
    "url": "https://magic.wizards.com/en/news/mtg-arena"
   },
   {
-   "title": "Zach Barash",
-   "url": "https://magic.wizards.com/en/news/archive?author=4GMiCaA57KCSiyf41o2KOJ"
+   "title": "Wizards of the Coast",
+   "url": "https://magic.wizards.com/en/news/archive?author=16KYD58d7OtFD4QhXVB23e"
   },
   {
-   "title": "Announcements",
-   "url": "https://magic.wizards.com/en/news/announcements"
+   "title": "Zach Barash",
+   "url": "https://magic.wizards.com/en/news/archive?author=4GMiCaA57KCSiyf41o2KOJ"
   }
  ],
  "news_fetch_ok": true
