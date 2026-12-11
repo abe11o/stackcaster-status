@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:00:01Z",
+ "generated_at": "2026-12-11T01:30:01Z",
  "site": {
   "healthz": 200,
   "landing": 200,
@@ -22,12 +22,16 @@
  "poller_events_26h": [],
  "news_headlines": [
   {
-   "title": "Arena Powered Cube Draft, December 8\u2013January 12",
-   "url": "https://magic.wizards.com/en/news/mtg-arena/arena-powered-cube-draft"
+   "title": "MagicCon: Tokyo \u2013 Where Titans Gather",
+   "url": "https://magic.wizards.com/en/news/announcements/magiccon-tokyo-where-titans-gather"
   },
   {
    "title": "Chaos Vault: The Zeta Set Puts the Playtest in Your Hands",
    "url": "https://magic.wizards.com/en/news/announcements/chaos-vault-the-zeta-set-puts-the-playtest-in-your-hands"
+  },
+  {
+   "title": "Arena Powered Cube Draft, December 8\u2013January 12",
+   "url": "https://magic.wizards.com/en/news/mtg-arena/arena-powered-cube-draft"
   },
   {
    "title": "State of Design 2026, Part 1",
@@ -36,10 +40,6 @@
   {
    "title": "Love Your Local Game Store Returns with a New Sol Ring Promo",
    "url": "https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo"
-  },
-  {
-   "title": "MagicCon: Tokyo \u2013 Where Titans Gather",
-   "url": "https://magic.wizards.com/en/news/announcements/magiccon-tokyo-where-titans-gather"
   },
   {
    "title": "Collecting Magic: The Gathering\u00ae | Star Trek\u2122",
